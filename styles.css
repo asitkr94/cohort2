@@ -1,0 +1,103 @@
+@font-face {
+    font-family: SF Pro Display;
+    src: url(/SF-Pro-Text-Regular.otf);
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: SF Pro Display;
+    background-color: black;
+    color: white;
+}
+
+#nav {
+    height: 50px;
+    width: 100%;
+    gap: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #141416;
+}
+
+#nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+#nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#iphone71pro {
+  padding-top: 50px;
+  text-align: center;
+}
+#iphone71pro h1 {
+  font-size: 60px;
+  font-weight: 600;
+    color: #ffffff;
+}
+#iphone71pro p {
+    margin-top: 10px;
+  font-size: 30px;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+#iphone71pro #btns {
+  margin-top: 35px;
+gap: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#btns #buy{
+    font-size: 17px;
+    background: rgba(0, 0, 0, 0);
+    color: #2997ff;
+    border: 1px solid #2997ff;
+  border-radius: 30px;
+  padding: 16px 30px;
+}
+#btns #learn{
+    font-size: 17px;
+    background: #0071E3;
+    color: #ffffff;
+    border: none;
+  border-radius: 25px;
+  padding: 16px 30px;  
+}
+#iphone71pro #btns button:hover {
+  background-color: #0c6ac7;
+}
+
+#buy:hover {
+    background: #0071E3;
+    border: none;
+    color: rgb(255, 255, 255);
+}
+
+#pro17image {
+    margin-top: 15px;
+    text-align: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+}
+#pro17image img {
+    width: 55.5%;
+    height: fit-content;
+    object-fit: contain;
+}
